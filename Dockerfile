@@ -1,4 +1,4 @@
-FROM docker.io/martizih/kaniko:v1.29.1-debug
+FROM docker.io/martizih/kaniko:v1.29.2-debug
 
 ENV HOME=/root
 ENV USER=root
