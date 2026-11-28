@@ -49,6 +49,9 @@ Settings can be defined using the `settings` option for woodpecker plugins. All 
 | `destinations`        | _none_  | can specify multiple image names from repositories. This can be used in combination with docker-config-json when using multiple registries.      |
 | `single-snapshot`     | `false` | take a single snapshot of the filesystem at the end of the build, so only one layer will be appended to the base image                               |
 | `cleanup`             | `false` | clean the filesystem at the end of the build                                                                    |
+| `env-file`            | _none_  | path (relative to the workspace) of a file with `KEY=value` lines that are exported before the build            |
+| `extra-opts`          | _none_  | additional options passed through to the kaniko executor                                                        |
+| `ignore-var-run`      | `true`  | set to `false` to include `/var/run` in snapshots (passes `--ignore-var-run=false`)                             |
 
 ## Multi registry push example
 
