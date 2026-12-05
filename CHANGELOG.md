@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.3.6](https://github.com/woodpecker-ci/plugin-kaniko/releases/tag/2.3.6) - 2026-12-05
+
+### 📦️ Dependency
+
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.5 [[#142](https://github.com/woodpecker-ci/plugin-kaniko/pull/142)]
+- chore(deps): update alpine docker tag to v3.25 [[#143](https://github.com/woodpecker-ci/plugin-kaniko/pull/143)]
+- chore(deps): update docker.io/martizih/kaniko docker tag to v1.29.2 [[#140](https://github.com/woodpecker-ci/plugin-kaniko/pull/140)]
+- chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.1.4 [[#138](https://github.com/woodpecker-ci/plugin-kaniko/pull/138)]
+
 ## [2.3.5](https://github.com/woodpecker-ci/plugin-kaniko/releases/tag/2.3.5) - 2026-11-14
 
 ### 📦️ Dependency
