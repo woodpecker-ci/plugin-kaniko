@@ -1,9 +1,10 @@
 # Changelog
 
-## [2.3.6](https://github.com/woodpecker-ci/plugin-kaniko/releases/tag/2.3.6) - 2026-12-12
+## [2.3.6](https://github.com/woodpecker-ci/plugin-kaniko/releases/tag/2.3.6) - 2026-12-19
 
 ### 📦️ Dependency
 
+- chore(deps): update pre-commit hook hadolint/hadolint to v2.17.0 [[#148](https://github.com/woodpecker-ci/plugin-kaniko/pull/148)]
 - chore(deps): update docker.io/woodpeckerci/plugin-ready-release-go docker tag to v4.2.0 [[#146](https://github.com/woodpecker-ci/plugin-kaniko/pull/146)]
 - chore(deps): update pre-commit hook hadolint/hadolint to v2.16.1 [[#147](https://github.com/woodpecker-ci/plugin-kaniko/pull/147)]
 - chore(deps): update docker.io/martizih/kaniko docker tag to v1.29.3 [[#144](https://github.com/woodpecker-ci/plugin-kaniko/pull/144)]
